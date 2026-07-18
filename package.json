@@ -1,0 +1,23 @@
+{
+  "name": "kimi-wakatime",
+  "version": "0.1.0",
+  "description": "WakaTime integration for Kimi Code CLI - track AI coding activity and time spent",
+  "type": "module",
+  "bin": {
+    "kimi-wakatime": "src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test 'test/*.test.js'"
+  },
+  "keywords": [
+    "wakatime",
+    "kimi",
+    "kimi-code",
+    "time-tracking",
+    "ai-coding"
+  ],
+  "license": "MIT"
+}
